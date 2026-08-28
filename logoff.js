@@ -1,0 +1,1 @@
+logoff: botao sair (simulado)
